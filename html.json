@@ -1,6 +1,10 @@
 {
-  "HTML Boilerplate with Dark CSS": {
-    "prefix": "!!!",
+  "Dark Card Hello World Template": {
+    "scope": "!!!",
+    "prefix": [
+      "html-dark-card",
+      "darkcard"
+    ],
     "body": [
       "<!DOCTYPE html>",
       "",
@@ -8,14 +12,14 @@
       "    <head>",
       "        <meta charset=\"UTF-8\">",
       "        <title>${1:Document}</title>",
-      "        <!-- #region style -->",
       "        <style>",
       "            :root {",
       "                --primary-background: #121214;",
       "                --primary-text: #ededed;",
       "                --secondary-background: #1a1a1e;",
       "                --secondary-text: #9ba1a6;",
-      "                --card-background: #21212646;",
+      "                --card-background: rgba(39, 39, 46, 0.85);",
+      "                --card-border: rgba(255, 255, 255, 0.1);",
       "            }",
       "",
       "            body {",
@@ -25,30 +29,30 @@
       "",
       "            .card {",
       "                background-color: var(--card-background);",
-      "                border-radius: 10px;",
-      "                backdrop-filter: blur(10px);",
-      "                margin: 1px;",
-      "                padding: 1px;",
+      "                border: 1px solid var(--card-border);",
+      "                border-radius: 12px;",
+      "                backdrop-filter: blur(12px);",
+      "                padding: 24px;",
+      "                margin: 20px;",
       "            }",
       "",
       "            .large-content {",
-      "                text-align: center; ",
-      "                margin-top: 150px; ",
+      "                text-align: center;",
+      "                margin-top: 150px;",
       "                font-size: 100px;",
       "                padding: 50px;",
       "            }",
       "        </style>",
-      "        <!-- #endregion -->",
       "    </head>",
       "",
       "    <body>",
       "        <div class=\"large-content card\">",
       "            <p>${2:Hello World!!!}</p>",
       "        </div>",
+      "        $0",
       "    </body>",
-      "</html>",
-      "$0"
+      "</html>"
     ],
-    "description": "ダークテーマのスタイルとカードコンポーネントを含むHTMLのテンプレート"
+    "description": "ダークテーマのカードスタイル付きHTMLテンプレート"
   }
 }
